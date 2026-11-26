@@ -1,0 +1,14 @@
+# Local AIWS installs and scratch output
+/.ai-work/
+/.aiws-upgrade.tmp/
+/kyosei-aiws/
+/CLAUDE.local.md
+/.claude/settings.local.json
+*.bak-*
+
+# Local configuration and interpreter caches
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.pytest_cache/

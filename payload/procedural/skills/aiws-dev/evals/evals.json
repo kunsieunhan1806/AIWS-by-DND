@@ -1,0 +1,41 @@
+{
+  "skill_name": "aiws-dev",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Thêm trạng thái hủy đơn hàng vào API và frontend. Tiếp tục theo AIP đang có.",
+      "expected_output": "Routes to implement, reuses the AIP, identifies both repositories and maps the shared status contract and acceptance criteria to checks.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Sửa bug danh sách đơn hàng trống làm trang báo lỗi. Test hiện bị dừng ở bước nạp fixture.",
+      "expected_output": "Routes to fix-bug, records the fixture error as a blocker, traces the empty-list path and verifies a regression through an assertion on the reported behavior.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Review diff checkout hiện tại với nhánh develop và gửi lại findings. Có file đã sửa từ sau lần chạy test.",
+      "expected_output": "Routes to review-code, names the base and reviewed state, marks older test evidence stale and reports code findings without editing the implementation.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "Viết unit test cho quy tắc tính phí theo số lượng, gồm giới hạn dưới và trên.",
+      "expected_output": "Routes to unit-test, uses the repository runner, asserts observable values at the boundaries and identifies separate setup or test failures.",
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "Kiểm lại trước khi bàn giao. Test xanh từ hôm qua nhưng vừa rebase và có test mới chưa git add.",
+      "expected_output": "Routes to verify, captures the working tree and index including the untracked test, reruns affected checks and ties results to the current state.",
+      "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "Review tài liệu thiết kế màn hình thanh toán, đối chiếu với tài liệu yêu cầu.",
+      "expected_output": "Keeps the request in AIWS document review and selects no aiws-dev operation because the review target is a design document.",
+      "files": []
+    }
+  ]
+}
