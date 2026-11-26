@@ -12,9 +12,9 @@ cụ Python. [START_HERE.md](START_HERE.md) dẫn đến các luồng cài và n
 | Knowledge Hub AIWS dựng sẵn | `.ai-work/wiki_sources/aiws_meta/`, `index.aiws.jsonl`, `relations.aiws.jsonl` |
 | Agent Pack và điểm gọi skill | `.ai-work/agents/`, `.claude/skills/`, `.claude/commands/` |
 
-`v1.2.1-local.2` là bản dựng nội bộ từ các phần dùng chung của commit
-`4f8d2ff` trong Kyosei. [Release notes](RELEASE_NOTES.md) ghi những phần tự
-bổ sung và giới hạn của nguồn này. [Manifest](MANIFEST.md) liệt kê mọi tệp
+`v1.2.1-local.2` là bản dựng nội bộ dựa trên AIWS MVP v1.2.1.
+[Release notes](RELEASE_NOTES.md) ghi các thay đổi của bản dựng.
+[Manifest](MANIFEST.md) liệt kê mọi tệp
 payload và [changelog](CHANGELOG.md) đối chiếu với bộ cài local.1. Bản local.2
 thêm xác minh trạng thái Git cho `aiws-dev` từ
 [đối chiếu các skill trên GitHub](SKILL_RESEARCH.md).
