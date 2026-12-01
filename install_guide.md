@@ -1,4 +1,4 @@
-# Cài AIWS v1.2.1-local.2 vào dự án mới
+# Cài AIWS v1.2.1-local.3 vào dự án mới
 
 Chuẩn bị Python 3.10 trở lên, thư mục dự án đích và `account_id` do người
 dùng chọn, ví dụ `minh-nguyen`. Dùng trình thông dịch trả về phiên bản khi
@@ -22,9 +22,30 @@ khởi tạo `account_info.yaml` để cấp mã AIP. Tệp quy tắc Claude c�
 thông tin tài khoản được thêm vào `.gitignore`. Trình cài đặt chạy kiểm tra
 quy tắc và smoke check cuối cùng.
 
-Nếu dự án đã dùng AIWS, áp dụng [luồng nâng cấp](UPGRADE_NOTES.md). Sau khi
-cài, điền SOP và hợp đồng làm việc của dự án trong `.ai-work/truth/`.
-Các lệnh kiểm tra bổ sung chạy từ thư mục gốc dự án:
+Nếu dự án đã dùng AIWS, áp dụng [luồng nâng cấp](UPGRADE_NOTES.md).
+
+## Soạn quy tắc dự án
+
+Chạy từ thư mục gốc của dự án đã cài hoặc nâng cấp.
+
+```text
+python .ai-work/tooling/prepare_truth_drafts.py --project-name "Tên dự án"
+```
+
+Lệnh tạo `SOP_MASTER.md` và `AI_WORK_CONTRACT.md` ở trạng thái `draft`
+trong `.ai-work/truth_drafts/`. Chạy lại sẽ giữ các bản nháp đã có.
+
+1. Điền phạm vi, vai trò và tiêu chí hoàn thành trong SOP Master.
+2. Điền nguồn được phép dùng, quyền thao tác, cách xử lý dữ liệu và người
+   phê duyệt trong AI Work Contract.
+3. Đưa bản nháp cho người phụ trách duyệt. Khi ban hành theo quy trình dự án,
+   ghi người duyệt và ngày hiệu lực, chuyển trạng thái sang `active` và đưa
+   nội dung đã duyệt vào hai file tương ứng trong `.ai-work/truth/`. Nếu
+   dự án đã có Truth, xem diff và áp dụng phần đã duyệt vào bản hiện hành.
+
+## Kiểm tra bộ cài
+
+Các lệnh kiểm tra bổ sung chạy từ thư mục gốc dự án.
 
 ```text
 python .ai-work/tooling/compose_aiws_rules.py --check

@@ -1,6 +1,6 @@
 ---
-aiws_version: v1.2.1-local.2
-release_date: 2026-11-26
+aiws_version: v1.2.1-local.3
+release_date: 2026-12-01
 ---
 
 Local build based on the v1.2.1 installed payload.

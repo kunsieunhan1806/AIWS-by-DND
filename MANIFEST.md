@@ -1,7 +1,7 @@
 # MANIFEST — AI Work System MVP Install Package
-**Version:** v1.2.1-local.2
-**Build date:** 2026-11-26
-**Total files:** 764
+**Version:** v1.2.1-local.3
+**Build date:** 2026-12-01
+**Total files:** 766
 
 ## Intentional exclusions
 
@@ -555,7 +555,7 @@ Các mục sau KHÔNG có trong package theo QUYẾT ĐỊNH chủ đích — đ
 | payload/procedural/skills/aiws-lint/operations/task.md | procedural | 8 |
 | payload/procedural/skills/aiws-lint/SKILL.md | procedural | 26 |
 | payload/procedural/skills/aiws-pkg/operations/build.md | procedural | 42 |
-| payload/procedural/skills/aiws-pkg/operations/install.md | procedural | 75 |
+| payload/procedural/skills/aiws-pkg/operations/install.md | procedural | 76 |
 | payload/procedural/skills/aiws-pkg/operations/upgrade.md | procedural | 72 |
 | payload/procedural/skills/aiws-pkg/SKILL.md | procedural | 28 |
 | payload/procedural/skills/aiws-review-plan/SKILL.md | procedural | 36 |
@@ -690,9 +690,10 @@ Các mục sau KHÔNG có trong package theo QUYẾT ĐỊNH chủ đích — đ
 | payload/tooling/normalize_wiki_meta.py | tooling | 269 |
 | payload/tooling/optional_deployment_helpers/aiws_smoke_check.py | tooling | 128 |
 | payload/tooling/personal_notebook_write.py | tooling | 210 |
+| payload/tooling/prepare_truth_drafts.py | tooling | 74 |
 | payload/tooling/project_profile.py | tooling | 231 |
 | payload/tooling/read_operating_memory.py | tooling | 80 |
-| payload/tooling/README.md | tooling | 104 |
+| payload/tooling/README.md | tooling | 105 |
 | payload/tooling/refresh_wiki_source_meta.py | tooling | 630 |
 | payload/tooling/rename_map.json | tooling | - |
 | payload/tooling/route_build_tool.py | tooling | 251 |
@@ -703,12 +704,13 @@ Các mục sau KHÔNG có trong package theo QUYẾT ĐỊNH chủ đích — đ
 | payload/tooling/test_e2e_handoff_workflow.py | tooling | 229 |
 | payload/tooling/test_handoff_stub_creation.py | tooling | 278 |
 | payload/tooling/test_lint_handoff_missing.py | tooling | 221 |
-| payload/tooling/TOOLS_INDEX.md | tooling | 63 |
+| payload/tooling/TOOLS_INDEX.md | tooling | 64 |
 | payload/tooling/triage_capture.py | tooling | 515 |
 | payload/tooling/wiki_meta.py | tooling | 171 |
 | payload/tooling/wiki_relations.py | tooling | 234 |
+| payload/truth_templates/AI_WORK_CONTRACT_starter.md | truth_templates | 42 |
 | payload/truth_templates/SOP_DevelopmentTasks.md | truth_templates | 89 |
-| payload/truth_templates/SOP_MASTER_starter.md | truth_templates | 94 |
+| payload/truth_templates/SOP_MASTER_starter.md | truth_templates | 103 |
 | payload/upstream_requests/IR_TEMPLATE.md | upstream_requests | 18 |
 | payload/upstream_requests/README.md | upstream_requests | 5 |
 | payload/wiki_guidelines/appendix/deprecated_transition/DEPRECATED_TRANSITION_NOTE.md | wiki_guidelines | 12 |

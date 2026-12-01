@@ -1,4 +1,4 @@
-# AI Work System MVP v1.2.1-local.2
+# AI Work System MVP v1.2.1-local.3
 
 Bộ cài cho dự án dùng Claude Code, Codex hoặc GitHub Copilot. Nó gồm phương
 pháp luận, mẫu SOP/AIP/Workspace, Knowledge Hub, các skill, Agent Pack và công
@@ -12,9 +12,7 @@ cụ Python. [START_HERE.md](START_HERE.md) dẫn đến các luồng cài và n
 | Knowledge Hub AIWS dựng sẵn | `.ai-work/wiki_sources/aiws_meta/`, `index.aiws.jsonl`, `relations.aiws.jsonl` |
 | Agent Pack và điểm gọi skill | `.ai-work/agents/`, `.claude/skills/`, `.claude/commands/` |
 
-`v1.2.1-local.2` là bản dựng nội bộ dựa trên AIWS MVP v1.2.1.
+`v1.2.1-local.3` thêm bước [tạo bản nháp SOP Master và AI Work Contract](install_guide.md#soạn-quy-tắc-dự-án).
 [Release notes](RELEASE_NOTES.md) ghi các thay đổi của bản dựng.
-[Manifest](MANIFEST.md) liệt kê mọi tệp
-payload và [changelog](CHANGELOG.md) đối chiếu với bộ cài local.1. Bản local.2
-thêm xác minh trạng thái Git cho `aiws-dev` từ
-[đối chiếu các skill trên GitHub](SKILL_RESEARCH.md).
+[Manifest](MANIFEST.md) liệt kê các tệp trong payload và
+[changelog](CHANGELOG.md) đối chiếu với bộ cài local.2.

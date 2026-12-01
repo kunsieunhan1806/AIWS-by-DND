@@ -1,4 +1,13 @@
-# AIWS v1.2.1-local.2
+# AIWS v1.2.1-local.3
+
+## Cải tiến từ v1.2.1-local.2
+
+- `prepare_truth_drafts.py` tạo SOP Master và AI Work Contract trong
+  `.ai-work/truth_drafts/` để nhóm dự án chỉnh sửa và duyệt. Chạy lại
+  sẽ giữ file đã có và tạo bản nháp còn thiếu.
+- Mẫu SOP có các bước xác nhận yêu cầu và tiêu chí bàn giao. Mẫu Contract
+  có các mục về quyền theo môi trường, dữ liệu được phép, Git và ngoại lệ.
+  Xem [luồng soạn quy tắc dự án](install_guide.md#soạn-quy-tắc-dự-án).
 
 ## Cải tiến từ v1.2.1-local.1
 
@@ -11,8 +20,7 @@
 - Ba adapter trỏ cùng một quy trình xác minh. Gói có sáu tình huống để đánh
   giá cách chọn thao tác và chất lượng đầu ra của skill.
 
-[Đối chiếu Claude Skills trên GitHub](SKILL_RESEARCH.md) ·
-[Thay đổi so với v1.2.1-local.1](CHANGELOG.md)
+[Đối chiếu Claude Skills trên GitHub](SKILL_RESEARCH.md)
 
 ## Nền tảng từ v1.2.1-local.1
 

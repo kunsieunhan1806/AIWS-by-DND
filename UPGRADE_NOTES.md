@@ -1,14 +1,14 @@
-# Nâng cấp lên AIWS v1.2.1-local.2
+# Nâng cấp lên AIWS v1.2.1-local.3
 
 Áp dụng cho dự án đã cài AIWS. Giữ một bản sao hoặc worktree riêng để xem
 trước diff. Hướng dẫn chi tiết nằm trong
 [quy trình nâng cấp](payload/procedural/skills/aiws-pkg/operations/upgrade.md).
 
-Nếu dự án đã dùng v1.2.1-local.1, áp dụng diff của gói mới vào các phần
-`skills`, `procedural`, `tooling` và `install_templates`. Sau đó xem
-trước `compose_aiws_rules.py --refresh`, áp dụng rồi chạy `--check`. Xác
-minh `/aiws-dev verify` có trong khối quy tắc mới. Các bước dưới đây vẫn
-dùng được khi nâng cấp từ v1.1.3.
+Nếu dự án đã dùng v1.2.1-local.2, các thay đổi payload của bản này nằm ở
+`truth_templates`, `tooling`, `procedural` và `install_templates`. Sau khi
+cập nhật, làm mới quy tắc ở bước 4. Khi cần soạn mới hoặc đề xuất sửa Truth,
+dùng [lệnh tạo bản nháp](install_guide.md#soạn-quy-tắc-dự-án).
+Các bước dưới đây cũng dùng được khi nâng cấp từ v1.1.3.
 
 1. Chọn tất cả section nếu muốn nâng cấp toàn bộ. Xác nhận phiên bản cũ bằng
    manifest của gói đã cài, cấu hình dự án hoặc lịch sử cài đặt. Bộ cài v1.1.3

@@ -21,6 +21,7 @@ Deterministic-first scripts for AI Work System MVP. **Stdlib-only by default**
 | `build_active_step_context.py` | Materialize `00c_active_step_context.md` from an AIP step |
 | `read_operating_memory.py` | Print the Operating Memory L2 digest (second read path — `aiws-aip create`) |
 | `diff_payload_tree.py` | Per-file ADD/UPDATE/UNCHANGED/REMOVED between a package payload and an installed tree (`upgrade` step 4) |
+| `prepare_truth_drafts.py --project-name "Project"` | Create missing SOP Master and AI Work Contract drafts in `.ai-work/truth_drafts/` for project review |
 
 ## Development verification
 

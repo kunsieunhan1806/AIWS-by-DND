@@ -45,6 +45,7 @@
 | `merge_wiki_source_profiles.py` | Merge canonical wiki_source_profiles into a project's profiles dir WITHOUT overwriting. |
 | `normalize_wiki_meta.py` | Batch-normalize legacy Wiki Source Meta fields to current lint-conformant form. |
 | `personal_notebook_write.py` | aiws-util-personal-notebook helper. |
+| `prepare_truth_drafts.py` | Prepare editable SOP and AI Work Contract drafts in an installed project. |
 | `project_profile.py` | create, check and complete `.ai-work/project_profile.yml`. |
 | `read_operating_memory.py` | Print the Operating Memory L2 digest on stdout (CR-AIWS-2026-08-029). |
 | `refresh_wiki_source_meta.py` | Refresh a Wiki Source Meta against the current source artifact. |
@@ -60,4 +61,4 @@
 | `wiki_meta.py` | Meta value-add reader — output a Wiki Source Meta's ORIENTATION info for AI WITHOUT |
 | `wiki_relations.py` | Query the Wiki Relations edge layer (opt-in, one-hop). |
 
-**Tổng: 53 tool.**
+**Tổng: 54 tool.**
